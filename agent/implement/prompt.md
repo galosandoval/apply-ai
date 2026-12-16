@@ -13,6 +13,8 @@ what survives — the working tree this run ends with is discarded.
 Follow the `implement` skill for how to carry the work out, and this
 repository's own conventions for what the result should look like:
 
+- Read `CLAUDE.md` at the repository root and follow the linked project rules
+  and applicable shared standards.
 - `docs/` — the decisions already made about this product's behaviour
   (`ats-score.md`, `editable-resume.md`, `resume-style.md`,
   `anti-fabrication-review.md`). Read the ones your change touches.

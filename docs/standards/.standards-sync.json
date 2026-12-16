@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "revision": "f7398756045a0e5867e498cfa30043ed2ee5e51d",
+  "dirty": false,
+  "files": {
+    "doc-comments": "c78d869d040c03bacc3b54e14e78cf1f33d7aa227681d525e8c2f9d161257f30",
+    "react-preferences": "bb34b0a0255730cc0ad5afc007682710c6c58b5b5371484f04cfaaa0cb756f60",
+    "third-party-encapsulation": "be6b60f253f36f11342d8a292f29cee54d25bb991a95b07d491afc390657df51",
+    "typescript-style": "f8c78d398500f2f2a62ad710796b9ff6f7eb9a50853bb08efb53382d4defc017"
+  }
+}
